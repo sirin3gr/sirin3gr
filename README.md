@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <img alt="Sirine Grich, étudiante en BTS SIO option SLAM, développeuse web" src="banner-light.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+    <img alt="Sirine Grich, étudiante en BTS SIO option SLAM, développeuse web" src="header-light.svg" width="100%">
   </picture>
 </p>
 
