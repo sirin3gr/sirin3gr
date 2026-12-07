@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://sirinegrich.xyz"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sirinegrich.xyz-C42B34?style=for-the-badge"></a>
-  <a href="https://github.com/sirin3gr/sirin3gr/blob/main/CV-Alternance.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-9E9820?style=for-the-badge"></a>
+  <a href="https://sirinegrich.xyz"><img alt="Voir mon portfolio" src="button-portfolio.png" height="48"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/sirin3gr/sirin3gr/blob/main/CV-Alternance.pdf"><img alt="Télécharger mon CV" src="button-cv.png" height="48"></a>
 </p>
 
 ## Salut !
