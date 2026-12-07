@@ -1,7 +1,8 @@
-<h1 align="center">Sirine Grich</h1>
-
 <p align="center">
-  Développeuse web, étudiante en BTS SIO option SLAM (2<sup>e</sup> année) en alternance à Lyon
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+    <img alt="Sirine Grich, étudiante en BTS SIO option SLAM, développeuse web" src="banner-light.png" width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -9,26 +10,28 @@
   <a href="https://sirinegrich.xyz/docs/CV-Alternance.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-9E9820?style=for-the-badge"></a>
 </p>
 
+## Salut !
+
+Je m'appelle Sirine, étudiante en deuxième année de BTS SIO (option SLAM).
+
+Je suis passionnée par la création et la conception de sites web et d'applications, notamment les projets qui combinent des interfaces soignées, un design responsive et des fonctionnalités réellement utiles.
+
+Je m'intéresse également à l'intelligence artificielle et à la façon de l'intégrer intelligemment dans mon travail.
+
+### Fun facts
+
+- J'ai deux chats
+- J'aime la randonnée et la découverte de la nature
+- J'aime explorer de nouvelles technologies
+- J'aime donner vie à des idées à travers des sites web et des applications
+
 ---
-
-## À propos
-
-Je conçois et développe des sites et des applications web, de la maquette à la mise en ligne : interface, API et base de données.
-
-En alternance chez SIET, entreprise de déménagement à Lyon, je fais évoluer son site WordPress (thème enfant PHP/CSS, blocs Elementor sur mesure). En cours, je réalise des projets plus applicatifs en C#, Node.js et React.
-
-Je m'intéresse aussi à l'intelligence artificielle et à la façon de l'intégrer avec discernement dans mon travail.
-
-## Projets
-
-| Projet | Description | Technologies |
-| --- | --- | --- |
-| [GSB AppliFrais](https://github.com/sirin3gr/gsb-applifrais) | Application web de gestion des frais des visiteurs médicaux : rôles visiteur et comptable, scan de reçus, statistiques, 24 tests automatiques. [Voir en ligne](https://gsb-applifrais.netlify.app) | React, Node.js, Express, MongoDB |
-| [GSB Ordonnances](https://github.com/sirin3gr/projetbtsblanc) | Application de bureau de gestion des patients et des ordonnances, avec alerte d'allergie et transactions. | C#, WinForms, MySQL, Docker |
-| [Portfolio](https://sirinegrich.xyz) | Mon portfolio, conçu et codé à la main. | HTML, CSS, JavaScript |
 
 ## Technologies
 
 <p>
-  <img alt="Technologies" src="https://skillicons.dev/icons?i=html,css,js,react,php,cs,c,nodejs,express,mongodb,mysql,wordpress,git,github,vscode,docker,vercel,netlify,figma&perline=10">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,cs,c,react,nodejs,express,mongodb,mysql,wordpress,figma,git,github,vscode,visualstudio,docker,vercel,netlify&perline=10&theme=dark">
+    <img alt="Technologies utilisées" src="https://skillicons.dev/icons?i=html,css,js,php,cs,c,react,nodejs,express,mongodb,mysql,wordpress,figma,git,github,vscode,visualstudio,docker,vercel,netlify&perline=10&theme=light">
+  </picture>
 </p>
