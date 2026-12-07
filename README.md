@@ -29,9 +29,6 @@ Je m'intéresse également à l'intelligence artificielle et à la façon de l'i
 
 ## Technologies
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,php,cs,c,react,nodejs,express,mongodb,mysql,wordpress,figma,git,github,vscode,visualstudio,docker,vercel,netlify&perline=10&theme=dark">
-    <img alt="Technologies utilisées" src="https://skillicons.dev/icons?i=html,css,js,php,cs,c,react,nodejs,express,mongodb,mysql,wordpress,figma,git,github,vscode,visualstudio,docker,vercel,netlify&perline=10&theme=light">
-  </picture>
+<p align="center">
+  <img alt="Technologies utilisées : HTML, CSS, JavaScript, React, PHP, WordPress, Node.js, Express, MongoDB, MySQL, C#, C, Git, GitHub, VS Code, Docker, Vercel, Netlify, Figma" src="technologies.png" width="90%">
 </p>
